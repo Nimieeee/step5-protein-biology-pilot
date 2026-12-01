@@ -1,0 +1,28 @@
+{
+  "n_cases": 3,
+  "n_paired_scored_cases": 3,
+  "step5_successes": 0,
+  "preview_successes": 0,
+  "step5_success_wilson_95": [
+    0.0,
+    0.5614970317550454
+  ],
+  "preview_success_wilson_95": [
+    0.0,
+    0.5614970317550454
+  ],
+  "step5_median_rmsd": 29.612492040447314,
+  "preview_median_rmsd": 38.40159186453082,
+  "median_difference_preview_minus_step5": 1.621560742995456,
+  "bootstrap_95_mean_difference": [
+    -1.9238066761124486,
+    31.850509190166942
+  ],
+  "preview_wins_lower_rmsd": 1,
+  "step5_wins_lower_rmsd": 2,
+  "ties": 0,
+  "step5_chemical_valid": 3,
+  "preview_chemical_valid": 3,
+  "step5_physical_valid": 3,
+  "preview_physical_valid": 3
+}

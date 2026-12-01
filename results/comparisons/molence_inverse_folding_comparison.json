@@ -1,0 +1,18 @@
+{
+  "step5_top_ranked_successes": 0,
+  "preview_top_ranked_successes": 1,
+  "step5_median_rmsd": 14.013054413008282,
+  "preview_median_rmsd": 16.382013027989,
+  "median_difference_preview_minus_step5": 3.021734108116584,
+  "bootstrap_95_mean_difference": [
+    -1.2340339926293447,
+    7.6883679057562
+  ],
+  "preview_wins_lower_rmsd": 4,
+  "step5_wins_lower_rmsd": 6,
+  "ties": 0,
+  "step5_mean_plddt": 85.72045593261718,
+  "preview_mean_plddt": 87.36212310791015,
+  "step5_mean_ptm": 0.4331960916519165,
+  "preview_mean_ptm": 0.6268086582422256
+}

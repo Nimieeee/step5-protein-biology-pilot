@@ -1,0 +1,22 @@
+[project]
+name = "step5-protein-evaluation"
+version = "0.1.0"
+description = "72-hour coding-agent pilot for protein-modeling evaluation"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy",
+  "scipy",
+  "pandas",
+  "rdkit",
+  "biopython",
+  "gemmi",
+  "pyyaml",
+  "requests",
+  "pytest",
+  "jsonschema",
+  "matplotlib"
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

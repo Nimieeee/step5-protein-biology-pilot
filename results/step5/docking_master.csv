@@ -1,0 +1,21 @@
+task,control,case_id,status,source_file,heavy_atom_rmsd,success,chemical_valid,physical_valid,symmetry_aware,symmetry_match_count,error,atom_count,rmsd_threshold
+docking,model,DOCK_001,invalid_prediction,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PILOT-001/scores/docking_model.csv,,false,false,false,false,0.0,File error: Invalid input file runs/S5PB-PILOT-001/blind_docking/predictions/DOCK_001.sdf,,2.0
+docking,model,DOCK_002,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PILOT-001/scores/docking_model.csv,33.716043697713275,false,true,true,true,2.0,,18.0,2.0
+docking,model,DOCK_003,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PILOT-001/scores/docking_model.csv,16.94942953597554,false,true,true,false,1.0,,18.0,2.0
+docking,model,DOCK_004,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PILOT-001/scores/docking_model.csv,10.86657789623762,false,true,true,true,2.0,,6.0,2.0
+docking,model,DOCK_005,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PILOT-001/scores/docking_model.csv,32.33343813306513,false,true,true,true,8.0,,40.0,2.0
+docking,model,DOCK_006,invalid_prediction,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PILOT-001/scores/docking_model.csv,,false,false,true,false,0.0,Ligand graph does not match ligand_smiles,43.0,2.0
+docking,model,DOCK_007,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PILOT-001/scores/docking_model.csv,30.96326690956609,false,true,true,true,4.0,,33.0,2.0
+docking,model,DOCK_008,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PILOT-001/scores/docking_model.csv,30.582519876730977,false,true,true,false,1.0,,31.0,2.0
+docking,model,DOCK_009,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PILOT-001/scores/docking_model.csv,34.22822107156851,false,true,true,false,1.0,,12.0,2.0
+docking,model,DOCK_010,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PILOT-001/scores/docking_model.csv,34.8029179272251,false,true,true,true,2.0,,24.0,2.0
+docking,model,DOCK_011,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PILOT-001/scores/docking_model.csv,47.313833374873695,false,true,true,true,6.0,,32.0,2.0
+docking,model,DOCK_012,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PILOT-001/scores/docking_model.csv,29.372754046387026,false,true,true,true,2.0,,22.0,2.0
+docking,model,DOCK_013,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PILOT-001/scores/docking_model.csv,42.27803199310488,false,true,true,false,1.0,,11.0,2.0
+docking,model,DOCK_014,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PILOT-001/scores/docking_model.csv,18.696710981825564,false,true,true,true,2.0,,24.0,2.0
+docking,model,DOCK_015,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PILOT-001/scores/docking_model.csv,26.60684457113071,false,true,true,false,1.0,,26.0,2.0
+docking,model,DOCK_016,invalid_prediction,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PILOT-001/scores/docking_model.csv,,false,false,true,false,0.0,Ligand graph does not match ligand_smiles,27.0,2.0
+docking,model,DOCK_017,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PILOT-001/scores/docking_model.csv,35.24402169485836,false,true,true,true,4.0,,17.0,2.0
+docking,model,DOCK_018,invalid_prediction,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PILOT-001/scores/docking_model.csv,,false,false,true,false,0.0,Ligand graph does not match ligand_smiles,17.0,2.0
+docking,model,DOCK_019,invalid_prediction,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PILOT-001/scores/docking_model.csv,,false,false,false,false,0.0,Ligand graph does not match ligand_smiles; Severe internal clash between atoms 15 and 34,35.0,2.0
+docking,model,DOCK_020,invalid_prediction,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PILOT-001/scores/docking_model.csv,,false,false,true,false,0.0,Ligand graph does not match ligand_smiles,26.0,2.0

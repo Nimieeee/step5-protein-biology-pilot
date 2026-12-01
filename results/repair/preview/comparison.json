@@ -1,0 +1,28 @@
+{
+  "n_cases": 3,
+  "n_paired_scored_cases": 3,
+  "baseline_successes": 0,
+  "repair_successes": 0,
+  "baseline_success_wilson_95": [
+    0.0,
+    0.5614970317550454
+  ],
+  "repair_success_wilson_95": [
+    0.0,
+    0.5614970317550454
+  ],
+  "baseline_median_rmsd": 31.112515024950614,
+  "repair_median_rmsd": 38.40159186453082,
+  "median_difference_repair_minus_baseline": 0.1215377584921562,
+  "bootstrap_95_mean_difference": [
+    -0.3823326127607558,
+    8.252047172408425
+  ],
+  "repair_wins_lower_rmsd": 1,
+  "baseline_wins_lower_rmsd": 2,
+  "ties": 0,
+  "baseline_chemical_valid": 3,
+  "repair_chemical_valid": 3,
+  "baseline_physical_valid": 3,
+  "repair_physical_valid": 3
+}

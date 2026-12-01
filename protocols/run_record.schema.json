@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Step 5 protein pilot run record",
+  "type": "object",
+  "required": [
+    "experiment_id",
+    "run_id",
+    "task",
+    "model_label",
+    "model_metadata_status",
+    "started_at",
+    "prompt_path",
+    "prompt_sha256",
+    "input_manifest",
+    "network_policy",
+    "allowed_tools",
+    "forbidden_tools",
+    "code_commit",
+    "environment_lock",
+    "status"
+  ],
+  "properties": {
+    "experiment_id": {"type": "string"},
+    "run_id": {"type": "string"},
+    "task": {
+      "type": "string",
+      "enum": ["inverse_folding", "variant_ranking", "blind_docking"]
+    },
+    "model_label": {"type": "string"},
+    "model_metadata_status": {
+      "type": "string",
+      "enum": ["verified", "user_reported_unverified"]
+    },
+    "agent_type": {"type": "string"},
+    "started_at": {"type": "string"},
+    "finished_at": {"type": "string"},
+    "prompt_path": {"type": "string"},
+    "prompt_sha256": {"type": "string"},
+    "input_manifest": {"type": "string"},
+    "network_policy": {"type": "string"},
+    "allowed_tools": {"type": "array", "items": {"type": "string"}},
+    "forbidden_tools": {"type": "array", "items": {"type": "string"}},
+    "code_commit": {"type": "string"},
+    "environment_lock": {"type": "string"},
+    "status": {
+      "type": "string",
+      "enum": ["planned", "running", "completed", "failed", "invalidated"]
+    },
+    "notes": {"type": "string"}
+  }
+}

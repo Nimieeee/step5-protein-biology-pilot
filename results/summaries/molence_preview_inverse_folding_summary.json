@@ -1,0 +1,32 @@
+{
+  "n_cases": 10,
+  "n_samples": 50,
+  "top_ranked_successes": 1,
+  "top_ranked_success_wilson_95": [
+    0.01787621309507295,
+    0.40415002679523837
+  ],
+  "top_ranked_median_ca_rmsd": 16.382013027989,
+  "best_of_five_successes": 1,
+  "best_of_five_success_wilson_95": [
+    0.01787621309507295,
+    0.40415002679523837
+  ],
+  "best_of_five_median_ca_rmsd": 16.267354540834162,
+  "per_sample_successes": 5,
+  "per_sample_success_wilson_95": [
+    0.04347576493189044,
+    0.21360231437479654
+  ],
+  "mean_plddt": 87.36212310791015,
+  "mean_ptm": 0.6268086582422256,
+  "clash_count": 0,
+  "top_ranked_median_ca_rmsd_bootstrap_95": [
+    9.6830808589947,
+    24.236604007947374
+  ],
+  "best_of_five_median_ca_rmsd_bootstrap_95": [
+    8.986857859327115,
+    24.236604007947374
+  ]
+}

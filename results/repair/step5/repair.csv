@@ -1,0 +1,4 @@
+task,control,case_id,status,heavy_atom_rmsd,success,chemical_valid,physical_valid,symmetry_aware,symmetry_match_count,atom_count,rmsd_threshold,error
+docking,model,DOCK_002,ok,29.612492040447314,false,true,true,true,2,18,2.0,
+docking,model,DOCK_008,ok,25.5942205489203,false,true,true,false,1,31,2.0,
+docking,model,DOCK_019,ok,40.32539854064327,false,true,true,true,6,35,2.0,

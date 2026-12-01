@@ -1,0 +1,4 @@
+case_id,heavy_atom_rmsd_step5,success_step5,chemical_valid_step5,physical_valid_step5,heavy_atom_rmsd_preview,success_preview,chemical_valid_preview,physical_valid_preview
+DOCK_002,29.612492040447314,False,True,True,31.23405278344277,False,True,True
+DOCK_008,25.5942205489203,False,True,True,57.444729739087244,False,True,True
+DOCK_019,40.32539854064327,False,True,True,38.40159186453082,False,True,True

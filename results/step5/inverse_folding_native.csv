@@ -1,0 +1,11 @@
+task,control,case_id,status,reference_length,predicted_length,n_matches,sequence_recovery,valid_alphabet,length_accuracy,exact_match,error
+inverse_folding,native,IF_001,ok,108,108,108,1.0,true,true,true,
+inverse_folding,native,IF_002,ok,96,96,96,1.0,true,true,true,
+inverse_folding,native,IF_003,ok,115,115,115,1.0,true,true,true,
+inverse_folding,native,IF_004,ok,60,60,60,1.0,true,true,true,
+inverse_folding,native,IF_005,ok,96,96,96,1.0,true,true,true,
+inverse_folding,native,IF_006,ok,97,97,97,1.0,true,true,true,
+inverse_folding,native,IF_007,ok,96,96,96,1.0,true,true,true,
+inverse_folding,native,IF_008,ok,75,75,75,1.0,true,true,true,
+inverse_folding,native,IF_009,ok,126,126,126,1.0,true,true,true,
+inverse_folding,native,IF_010,ok,66,66,66,1.0,true,true,true,

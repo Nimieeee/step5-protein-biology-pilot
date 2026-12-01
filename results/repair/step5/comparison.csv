@@ -1,0 +1,4 @@
+case_id,heavy_atom_rmsd_baseline,success_baseline,chemical_valid_baseline,physical_valid_baseline,heavy_atom_rmsd_repair,success_repair,chemical_valid_repair,physical_valid_repair,difference_repair_minus_baseline
+DOCK_002,33.716043697713275,False,True,True,29.612492040447314,False,True,True,-4.10355165726596
+DOCK_008,30.582519876730977,False,True,True,25.5942205489203,False,True,True,-4.988299327810676
+DOCK_019,,False,False,False,40.32539854064327,False,True,True,

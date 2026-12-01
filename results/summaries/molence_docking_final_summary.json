@@ -1,0 +1,30 @@
+{
+  "n_total_cases": 20,
+  "n_valid_cases": 18,
+  "n_oom": 2,
+  "top_ranked_successes": 10,
+  "top_ranked_success_rate": 0.5555555555555556,
+  "top_ranked_success_wilson_95": [
+    0.33716415642042785,
+    0.7544048187299436
+  ],
+  "best_of_five_successes": 11,
+  "best_of_five_success_rate": 0.6111111111111112,
+  "per_sample_successes": 50,
+  "per_sample_total": 90,
+  "per_sample_success_rate": 0.5555555555555556,
+  "median_top_rmsd": 1.6691107126873992,
+  "median_best_rmsd": 1.3479699267597736,
+  "mean_iptm": 0.834054720070627,
+  "mean_plddt": 93.48867755466037,
+  "chemical_valid": 18,
+  "physical_valid": 16,
+  "median_top_rmsd_bootstrap_95": [
+    0.5520396984425773,
+    10.060386937983559
+  ],
+  "median_best_rmsd_bootstrap_95": [
+    0.4779555727292585,
+    8.737017582688292
+  ]
+}

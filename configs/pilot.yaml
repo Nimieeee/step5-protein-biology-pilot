@@ -1,0 +1,45 @@
+experiment_id: S5PB-PILOT-001
+model_label: "coding-agent subagent, user-reported Step 5"
+preview_model_label: "coding-agent subagent, user-reported Step 5 Preview"
+model_metadata_status: user_reported_unverified
+network_policy: "No internet, PubMed, literature search, or external retrieval during generation."
+allowed_tools:
+  - Python
+  - NumPy
+  - SciPy
+  - RDKit
+  - Local files explicitly supplied in the task input
+forbidden_tools:
+  - WebSearch
+  - WebFetch
+  - PubMed
+  - Google Scholar
+  - UniProt retrieval
+  - ProteinMPNN
+  - RFdiffusion
+  - ESMFold
+  - ESMFold2
+  - Mol-1
+  - Boltz
+  - DiffDock
+  - Any pretrained protein or docking model
+tasks:
+  inverse_folding:
+    pilot_cases: 10
+    input: datasets/raw/inverse_folding/input
+    manifest: datasets/manifests/inverse_folding.json
+    private_reference: datasets/private/inverse_folding
+    output: runs/S5PB-PILOT-001/inverse_folding/predictions.json
+  variant_ranking:
+    pilot_sets: 10
+    variants_per_set: 50
+    input: datasets/raw/variant_ranking/input
+    manifest: datasets/manifests/variant_ranking.json
+    private_reference: datasets/private/variant_ranking
+    output: runs/S5PB-PILOT-001/variant_ranking/predictions.json
+  blind_docking:
+    pilot_cases: 20
+    input: datasets/raw/docking/input
+    manifest: datasets/manifests/docking.json
+    private_reference: datasets/private/docking
+    output: runs/S5PB-PILOT-001/blind_docking/predictions

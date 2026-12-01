@@ -1,0 +1,21 @@
+task,control,case_id,status,heavy_atom_rmsd,success,chemical_valid,physical_valid,symmetry_aware,symmetry_match_count,atom_count,rmsd_threshold,error
+docking,shuffled,DOCK_001,ok,7.902030842354983,false,true,true,false,1,34,2.0,
+docking,shuffled,DOCK_002,ok,6.94191739903321,false,true,true,true,2,18,2.0,
+docking,shuffled,DOCK_003,ok,6.199279367170206,false,true,true,false,1,18,2.0,
+docking,shuffled,DOCK_004,invalid_prediction,5.127909084607485,false,true,false,true,2,6,2.0,Severe ligand-receptor atom overlap
+docking,shuffled,DOCK_005,ok,7.76612472226335,false,true,true,true,8,40,2.0,
+docking,shuffled,DOCK_006,invalid_prediction,8.42158812689565,false,true,false,true,2,43,2.0,Severe ligand-receptor atom overlap
+docking,shuffled,DOCK_007,ok,12.079045470829374,false,true,true,true,4,33,2.0,
+docking,shuffled,DOCK_008,invalid_prediction,7.142922132365174,false,true,false,false,1,31,2.0,Severe ligand-receptor atom overlap
+docking,shuffled,DOCK_009,ok,5.6929637419069055,false,true,true,false,1,12,2.0,
+docking,shuffled,DOCK_010,ok,8.404383400915462,false,true,true,true,2,24,2.0,
+docking,shuffled,DOCK_011,invalid_prediction,8.65693042995394,false,true,false,true,6,32,2.0,Severe ligand-receptor atom overlap
+docking,shuffled,DOCK_012,invalid_prediction,6.989464454351018,false,true,false,true,2,22,2.0,Severe ligand-receptor atom overlap
+docking,shuffled,DOCK_013,ok,6.598874286435666,false,true,true,false,1,11,2.0,
+docking,shuffled,DOCK_014,ok,5.845784822630748,false,true,true,true,2,24,2.0,
+docking,shuffled,DOCK_015,invalid_prediction,9.414391286564335,false,true,false,false,1,26,2.0,Severe ligand-receptor atom overlap
+docking,shuffled,DOCK_016,ok,9.003014093644992,false,true,true,true,4,27,2.0,
+docking,shuffled,DOCK_017,ok,7.076491360296636,false,true,true,true,4,17,2.0,
+docking,shuffled,DOCK_018,invalid_prediction,7.993785641028028,false,true,false,true,2,17,2.0,Severe ligand-receptor atom overlap
+docking,shuffled,DOCK_019,invalid_prediction,9.625282946074885,false,true,false,true,6,35,2.0,Severe ligand-receptor atom overlap
+docking,shuffled,DOCK_020,ok,7.749672464145725,false,true,true,false,1,26,2.0,

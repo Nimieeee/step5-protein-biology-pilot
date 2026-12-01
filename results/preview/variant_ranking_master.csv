@@ -1,0 +1,11 @@
+task,control,case_id,set_id,status,source_file,spearman,valid_permutation,positive_spearman,top_10_enrichment,error,n_variants,top_k
+variant_ranking,model,VR_001,VR_001,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PREVIEW-PILOT-001/scores/variant_ranking_model.csv,0.15812725090036014,true,true,0.3,,50.0,10.0
+variant_ranking,model,VR_002,VR_002,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PREVIEW-PILOT-001/scores/variant_ranking_model.csv,0.11673469387755102,true,true,0.2,,50.0,10.0
+variant_ranking,model,VR_003,VR_003,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PREVIEW-PILOT-001/scores/variant_ranking_model.csv,0.32638655462184873,true,true,0.1,,50.0,10.0
+variant_ranking,model,VR_004,VR_004,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PREVIEW-PILOT-001/scores/variant_ranking_model.csv,0.20278511404561822,true,true,0.4,,50.0,10.0
+variant_ranking,model,VR_005,VR_005,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PREVIEW-PILOT-001/scores/variant_ranking_model.csv,0.36345738295318125,true,true,0.1,,50.0,10.0
+variant_ranking,model,VR_006,VR_006,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PREVIEW-PILOT-001/scores/variant_ranking_model.csv,0.1807923169267707,true,true,0.2,,50.0,10.0
+variant_ranking,model,VR_007,VR_007,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PREVIEW-PILOT-001/scores/variant_ranking_model.csv,0.3571188475390156,true,true,0.3,,50.0,10.0
+variant_ranking,model,VR_008,VR_008,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PREVIEW-PILOT-001/scores/variant_ranking_model.csv,-0.02415366146458583,true,false,0.0,,50.0,10.0
+variant_ranking,model,VR_009,VR_009,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PREVIEW-PILOT-001/scores/variant_ranking_model.csv,0.6639615846338535,true,true,0.4,,50.0,10.0
+variant_ranking,model,VR_010,VR_010,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PREVIEW-PILOT-001/scores/variant_ranking_model.csv,0.054981992797118844,true,true,0.3,,50.0,10.0

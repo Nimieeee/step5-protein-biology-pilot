@@ -1,0 +1,11 @@
+task,control,case_id,status,reference_length,predicted_length,n_matches,sequence_recovery,valid_alphabet,length_accuracy,exact_match,error
+inverse_folding,model,IF_001,ok,108,108,7,0.06481481481481481,true,true,false,
+inverse_folding,model,IF_002,ok,96,96,20,0.20833333333333334,true,true,false,
+inverse_folding,model,IF_003,ok,115,115,9,0.0782608695652174,true,true,false,
+inverse_folding,model,IF_004,ok,60,60,12,0.2,true,true,false,
+inverse_folding,model,IF_005,ok,96,96,10,0.10416666666666667,true,true,false,
+inverse_folding,model,IF_006,ok,97,97,10,0.10309278350515463,true,true,false,
+inverse_folding,model,IF_007,ok,96,96,8,0.08333333333333333,true,true,false,
+inverse_folding,model,IF_008,ok,75,75,8,0.10666666666666667,true,true,false,
+inverse_folding,model,IF_009,ok,126,126,15,0.11904761904761904,true,true,false,
+inverse_folding,model,IF_010,ok,66,66,11,0.16666666666666666,true,true,false,

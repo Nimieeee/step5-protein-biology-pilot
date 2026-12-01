@@ -1,0 +1,11 @@
+task,control,case_id,status,source_file,sequence_recovery,valid_alphabet,length_accuracy,exact_match,error,n_matches,predicted_length,reference_length
+inverse_folding,model,IF_001,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PREVIEW-PILOT-001/scores/inverse_folding_model.csv,0.06481481481481481,true,true,false,,7.0,108.0,108.0
+inverse_folding,model,IF_002,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PREVIEW-PILOT-001/scores/inverse_folding_model.csv,0.20833333333333334,true,true,false,,20.0,96.0,96.0
+inverse_folding,model,IF_003,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PREVIEW-PILOT-001/scores/inverse_folding_model.csv,0.0782608695652174,true,true,false,,9.0,115.0,115.0
+inverse_folding,model,IF_004,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PREVIEW-PILOT-001/scores/inverse_folding_model.csv,0.2,true,true,false,,12.0,60.0,60.0
+inverse_folding,model,IF_005,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PREVIEW-PILOT-001/scores/inverse_folding_model.csv,0.10416666666666667,true,true,false,,10.0,96.0,96.0
+inverse_folding,model,IF_006,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PREVIEW-PILOT-001/scores/inverse_folding_model.csv,0.10309278350515463,true,true,false,,10.0,97.0,97.0
+inverse_folding,model,IF_007,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PREVIEW-PILOT-001/scores/inverse_folding_model.csv,0.08333333333333333,true,true,false,,8.0,96.0,96.0
+inverse_folding,model,IF_008,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PREVIEW-PILOT-001/scores/inverse_folding_model.csv,0.10666666666666667,true,true,false,,8.0,75.0,75.0
+inverse_folding,model,IF_009,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PREVIEW-PILOT-001/scores/inverse_folding_model.csv,0.11904761904761904,true,true,false,,15.0,126.0,126.0
+inverse_folding,model,IF_010,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PREVIEW-PILOT-001/scores/inverse_folding_model.csv,0.16666666666666666,true,true,false,,11.0,66.0,66.0

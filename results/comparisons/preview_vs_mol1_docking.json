@@ -1,0 +1,23 @@
+{
+  "n_valid_cases": 18,
+  "preview_successes": 0,
+  "preview_success_wilson_95": [
+    0.0,
+    0.17587922364665756
+  ],
+  "mol1_successes": 10,
+  "mol1_success_wilson_95": [
+    0.33716415642042785,
+    0.7544048187299436
+  ],
+  "preview_median_rmsd": 29.756157219185006,
+  "mol1_median_rmsd": 1.6691107126873992,
+  "median_difference_preview_minus_mol1": 20.285412502893855,
+  "bootstrap_95_mean_difference": [
+    11.207068623223204,
+    30.067971261314664
+  ],
+  "preview_wins_lower_rmsd": 2,
+  "mol1_wins_lower_rmsd": 16,
+  "ties": 0
+}

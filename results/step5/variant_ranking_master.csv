@@ -1,0 +1,11 @@
+task,control,case_id,set_id,status,source_file,spearman,valid_permutation,positive_spearman,top_10_enrichment,error,n_variants,top_k
+variant_ranking,model,VR_001,VR_001,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PILOT-001/scores/variant_ranking_model.csv,-0.028763505402160862,true,false,0.3,,50.0,10.0
+variant_ranking,model,VR_002,VR_002,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PILOT-001/scores/variant_ranking_model.csv,-0.21354141656662667,true,false,0.1,,50.0,10.0
+variant_ranking,model,VR_003,VR_003,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PILOT-001/scores/variant_ranking_model.csv,0.1859783913565426,true,true,0.2,,50.0,10.0
+variant_ranking,model,VR_004,VR_004,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PILOT-001/scores/variant_ranking_model.csv,0.03135654261704682,true,true,0.2,,50.0,10.0
+variant_ranking,model,VR_005,VR_005,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PILOT-001/scores/variant_ranking_model.csv,0.15198079231692677,true,true,0.4,,50.0,10.0
+variant_ranking,model,VR_006,VR_006,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PILOT-001/scores/variant_ranking_model.csv,0.375078031212485,true,true,0.4,,50.0,10.0
+variant_ranking,model,VR_007,VR_007,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PILOT-001/scores/variant_ranking_model.csv,0.42914765906362545,true,true,0.4,,50.0,10.0
+variant_ranking,model,VR_008,VR_008,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PILOT-001/scores/variant_ranking_model.csv,0.18348139255702278,true,true,0.0,,50.0,10.0
+variant_ranking,model,VR_009,VR_009,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PILOT-001/scores/variant_ranking_model.csv,0.5387274909963985,true,true,0.3,,50.0,10.0
+variant_ranking,model,VR_010,VR_010,ok,/Users/mac/research and capacity building/step5_protein_evaluation/runs/S5PB-PILOT-001/scores/variant_ranking_model.csv,0.22756302521008404,true,true,0.2,,50.0,10.0

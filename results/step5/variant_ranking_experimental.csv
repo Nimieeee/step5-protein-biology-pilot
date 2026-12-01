@@ -1,0 +1,11 @@
+task,control,case_id,set_id,status,n_variants,valid_permutation,spearman,positive_spearman,top_k,top_10_enrichment,error
+variant_ranking,experimental_order,VR_001,VR_001,ok,50,true,0.9999999999999999,true,10,1.0,
+variant_ranking,experimental_order,VR_002,VR_002,ok,50,true,0.9999999999999999,true,10,1.0,
+variant_ranking,experimental_order,VR_003,VR_003,ok,50,true,0.9999999999999999,true,10,1.0,
+variant_ranking,experimental_order,VR_004,VR_004,ok,50,true,0.9999999999999999,true,10,1.0,
+variant_ranking,experimental_order,VR_005,VR_005,ok,50,true,0.9999999999999999,true,10,1.0,
+variant_ranking,experimental_order,VR_006,VR_006,ok,50,true,0.9999999999999999,true,10,1.0,
+variant_ranking,experimental_order,VR_007,VR_007,ok,50,true,0.9999999999999999,true,10,1.0,
+variant_ranking,experimental_order,VR_008,VR_008,ok,50,true,0.9999999999999999,true,10,1.0,
+variant_ranking,experimental_order,VR_009,VR_009,ok,50,true,0.9999999999999999,true,10,1.0,
+variant_ranking,experimental_order,VR_010,VR_010,ok,50,true,0.9999999999999999,true,10,1.0,
