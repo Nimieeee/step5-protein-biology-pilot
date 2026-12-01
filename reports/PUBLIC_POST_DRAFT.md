@@ -28,7 +28,7 @@ The main findings were mixed. Preview produced valid docking outputs more consis
 
 The project includes frozen prompts, hidden reference labels, automatic scoring, positive and negative controls, per-case results and a full failure analysis. The goal is to replace broad model claims with small, reproducible experiments.
 
-Full report and code: [repository link]
+Full report and code: https://github.com/Nimieeee/step5-protein-biology-pilot
 
 ## Repair follow-up post
 
@@ -43,11 +43,11 @@ Across three cases:
 
 The result suggests Step 5 was more consistent in this small repair pilot, but three cases are not enough to make a broad capability claim.
 
-Full repair report: [repository link]
+Full repair report: https://github.com/Nimieeee/step5-protein-biology-pilot
 
 ## Posting checklist
 
-- Replace `[repository link]` with the public GitHub URL.
+- Confirm the public GitHub URL is accessible.
 - Do not mention AI4S credits, access terms or private communications.
 - Do not claim GPT-6 parity or superiority.
 - State that exact checkpoints were not independently verified if the post is public.

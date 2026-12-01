@@ -136,7 +136,7 @@ Keep StepFun as the primary audience. OpenAI is tagged only as the research insp
 
 ## Pre-publication checklist
 
-- Replace the repository placeholder with the public GitHub URL.
+- Repository: https://github.com/Nimieeee/step5-protein-biology-pilot
 - Confirm the repository contains no private labels, credentials or AI4S access details.
 - Post tweet 1, then add posts 2 to 9 as replies.
 - Attach the matching image to posts 1, 4, 5, 6, 7 and 8.
